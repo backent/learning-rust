@@ -1,0 +1,11 @@
+id,name,value
+1,temperature,23.5
+2,humidity,60.2
+3,pressure,1013.0
+4,wind_speed,15.7
+5,rainfall,4.2
+6,uv_index,7.8
+7,cloud_cover,35.0
+8,visibility,12.5
+9,dew_point,14.3
+10,solar_radiation,450.0

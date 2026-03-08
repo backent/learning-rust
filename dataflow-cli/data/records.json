@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "temperature", "value": 23.5},
+  {"id": 2, "name": "humidity",    "value": 60.2},
+  {"id": 3, "name": "pressure",    "value": 1013.0},
+  {"id": 4, "name": "wind_speed",  "value": 15.7},
+  {"id": 5, "name": "rainfall",    "value": 4.2}
+]
